@@ -8,6 +8,8 @@ An independent roleplay city with Valhalla styling, gameplay integrations and ci
 
 ## Join the city
 
+**New player? Start with the [step-by-step setup guide](PLAYER-SETUP.md).** [Discord setup message](DISCORD-SETUP-PIN.md) · [Download the help package](downloads/Valhalla-Player-Setup.zip)
+
 - **Server:** Valhalla RP
 - **Direct Connect:** `128.254.184.73:30140`
 - **Configured player slots:** 32
