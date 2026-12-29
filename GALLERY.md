@@ -1,5 +1,7 @@
 # Valhalla RP — current UI gallery
 
+**Valhalla RP — sovereign_rp / Visionary Role Play Network (VRP).** [Community Discord](https://discord.gg/KgXWuEBrSg).
+
 Based on LeonidaMP by SixM — https://sixm.run. Credit to the platform, framework and original resource authors.
 
 These are screenshots of the current browser interfaces using sample state. They are not generated concept art, game-location photographs, or proof of gameplay acceptance.
