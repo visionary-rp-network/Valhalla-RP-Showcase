@@ -14,6 +14,24 @@ A GTA6 roleplay city built on **LeonidaMP by SixM** and **LeonidaOS**, bringing 
 - **Client:** [LeonidaMP/SixM launcher](https://sixm.run/en/download)
 - **Help:** [Player setup guide](PLAYER-SETUP.md) · [Download help package](downloads/Valhalla-Player-Setup.zip)
 
+## Server showcase
+
+![Valhalla RP overview: inventory, equipment, radial menus, phone, dealerships, crafting, clothing, city tools and vehicle HUD](images/ui-collage-overview.jpg)
+
+Development interface captures with sample state; some are earlier versions. Open the [full gallery](GALLERY.md) for current previews and individual captions.
+
+| Inventory and storage | City hub |
+|---|---|
+| ![Valhalla inventory and carried storage](images/01-inventory-vice-glass.jpg) | ![Valhalla city hub and settings navigation](images/35-valhalla-city-hub.png) |
+
+| Weapon and item wheel | Clothing studio |
+|---|---|
+| ![Valhalla equipment wheel](images/08-equipment-wheel-weapons.jpg) | ![Valhalla clothing studio](images/11-clothing-studio.jpg) |
+
+| Vehicle dealerships | Crafting and processing |
+|---|---|
+| ![Valhalla specialist dealership interface](images/17-dealership-categories.png) | ![Valhalla processing workbench](images/21-processing-workbench.png) |
+
 ## The server
 
 The latest inspected installation runs **83 resources**. The city is in active development and play testing. This overview covers the whole project; individual systems have different testing and location-readiness requirements.
