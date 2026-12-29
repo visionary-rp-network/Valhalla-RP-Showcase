@@ -1,0 +1,18 @@
+# Public information and screenshots only.
+resources/
+server-data/
+*.luau
+*.lua
+*.toml
+*.key
+*.pem
+*.pfx
+*.db
+*.db-*
+*.sqlite*
+*.exe
+*.dll
+*.rpf
+*.ttpf
+.env
+.env.*

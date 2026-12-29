@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Interaction prompts",
+    "file": "images/current/vice-interaction-prompt.png",
+    "description": "Larger key badge and text in the Vice palette.",
+    "kind": "Browser-rendered Valhalla UI; sample state, not a gameplay recording",
+    "sha256": "3905f3647896d48aee868e232d6b0e4ac6bf531dd4e93cda6d51d97d84c56995"
+  },
+  {
+    "title": "Fishing",
+    "file": "images/current/fishing-panel.png",
+    "description": "Separate landing progress and line tension, with a marked safe band.",
+    "kind": "Browser-rendered Valhalla UI; sample state, not a gameplay recording",
+    "sha256": "a694773271c587dd9e71d5032bad291d0e86efe2a5114f9fb09c5c0254b5b5e0"
+  },
+  {
+    "title": "Register skill check",
+    "file": "images/current/vice-register-minigame.png",
+    "description": "Two timed pins, followed by a server-timed drawer search. Installed code; in-game acceptance pending.",
+    "kind": "Browser-rendered Valhalla UI; sample state, not a gameplay recording",
+    "sha256": "628ffba883e7f91661fbfea90f39533aec9e0b7063d29f74a2ec3eab5456242c"
+  },
+  {
+    "title": "Recovery",
+    "file": "images/current/recovery-panel.png",
+    "description": "Paid recovery after two minutes; free hospital recovery after five. Hold the chosen button for five seconds.",
+    "kind": "Browser-rendered Valhalla UI; sample state, not a gameplay recording",
+    "sha256": "45b9a35323804fe039148fe67b856b93f7c5c9cf17bb238606142b35bb627d70"
+  },
+  {
+    "title": "Workshop menu",
+    "file": "images/current/workshop-panel.png",
+    "description": "The shared Ox-style menu layout. Sample workshop entries, not a claim that every location is aligned.",
+    "kind": "Browser-rendered Valhalla UI; sample state, not a gameplay recording",
+    "sha256": "c876a911fc4c33ea139f9eb615083de9accf0f5e2709458a5c001dc2dae3bcb9"
+  }
+]

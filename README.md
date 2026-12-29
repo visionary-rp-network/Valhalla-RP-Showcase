@@ -25,19 +25,19 @@ An independent roleplay city with Valhalla styling, gameplay integrations and ci
 - In-game staff tools for placing interactions, collection points, benches, recipes and transport locations.
 - Reduced native/RP interaction overlap, with broader coverage under testing.
 
-Fishing visuals, equipment/controller behavior and first-pickup vehicle spawning remain under review. New source changes are not necessarily installed on the live server immediately. This is not a finished or bug-free release.
+The server is in active play testing. Recent work includes clearer Vice-style prompts, fishing meters, character/clothing stability, garage appearance and downed-state handling. Native unshared-car unlocking, underwater/scuba support and some location access remain under review. Gallery captions distinguish current UI from gameplay acceptance.
 
 ## See the city
 
 [Full UI gallery](GALLERY.md) · [Discord progress post](DISCORD-POST.md) · [Credits](CREDITS.md)
 
-![Valhalla UI overview](images/ui-collage-overview.jpg)
+![Current Vice interaction prompt](images/current/vice-interaction-prompt.png)
 
-*Development previews and sample state. Based on LeonidaMP by SixM — https://sixm.run*
+*Browser-rendered current UI with sample state. Open the [full gallery](GALLERY.md) for larger pictures. Based on LeonidaMP by SixM — https://sixm.run*
 
-![Valhalla loading-screen preview](images/loading-screen-v2.jpg)
+![Current fishing interface](images/current/fishing-panel.png)
 
-*Loading-screen preview. Based on LeonidaMP by SixM — https://sixm.run*
+*Current fishing UI, not a gameplay recording. Based on LeonidaMP by SixM — https://sixm.run*
 
 ## Credits and reuse
 
