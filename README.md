@@ -16,9 +16,9 @@ A GTA6 roleplay city built on **LeonidaMP by SixM** and **LeonidaOS**, bringing 
 
 ## Server showcase
 
-![Valhalla RP overview: inventory, equipment, radial menus, phone, dealerships, crafting, clothing, city tools and vehicle HUD](images/ui-collage-overview.jpg)
+![Valhalla RP: inventory, equipment wheel, criminal tablet and vehicle customization](images/valhalla-ui-showcase-20261230.png)
 
-Development interface captures with sample state; some are earlier versions. Open the [full gallery](GALLERY.md) for current previews and individual captions.
+A share board composed from actual UI captures with sample state. The equipment wheel is an earlier capture. [Full gallery](GALLERY.md) · [Media notes](MEDIA-NOTES.md) · [Latest changes and player checks](LATEST-UPDATES.md).
 
 | Inventory and storage | City hub |
 |---|---|
@@ -31,6 +31,16 @@ Development interface captures with sample state; some are earlier versions. Ope
 | Vehicle dealerships | Crafting and processing |
 |---|---|
 | ![Valhalla specialist dealership interface](images/17-dealership-categories.png) | ![Valhalla processing workbench](images/21-processing-workbench.png) |
+
+## Crime, HUD and activities
+
+![Drug processing, HUD, fishing and register robbery](images/valhalla-gameplay-showcase-20261230.png)
+
+## Radio, clothing and progression
+
+![Radio, clothing studio, vehicle collections and street reputation](images/valhalla-radio-style-showcase-20261230.png)
+
+These boards combine actual UI captures with sample state. Individual captures and earlier-version notes are in the [media record](MEDIA-NOTES.md).
 
 ## The server
 

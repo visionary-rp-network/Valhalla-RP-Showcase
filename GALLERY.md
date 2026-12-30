@@ -1,5 +1,24 @@
 # Valhalla RP — current UI gallery
 
+## Crime, HUD and city life
+
+![Drug processing, HUD, fishing and register robbery](images/valhalla-gameplay-showcase-20261230.png)
+
+![Radio, clothing, vehicle collections and street reputation](images/valhalla-radio-style-showcase-20261230.png)
+
+
+## Latest interfaces
+
+![Four-panel UI showcase](images/valhalla-ui-showcase-20261230.png)
+
+Share composition from actual UI captures with sample state. [Sources and composition notes](MEDIA-NOTES.md).
+
+| Criminal tablet | Workshop customization |
+|---|---|
+| ![Tablet](images/criminal-tablet-current.png) | ![Workshop](images/workshop-customization-current.png) |
+
+![Welcome controls reminder](images/welcome-controls-current.png)
+
 **Valhalla RP — sovereign_rp / Visionary Role Play Network (VRP).** [Community Discord](https://discord.gg/KgXWuEBrSg).
 
 Based on LeonidaMP by SixM — https://sixm.run. Credit to the platform, framework and original resource authors.
