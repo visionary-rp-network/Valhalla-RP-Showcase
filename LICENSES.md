@@ -7,7 +7,7 @@ There is no blanket license replacing the licenses of all server components. Thi
 | Material or reference | Attribution and retained notice |
 |---|---|
 | Valhalla RP project identity and project-specific work | **sovereign_rp / Visionary Role Play Network (VRP)**; [project attribution](NOTICE.md). No new blanket software license is granted here |
-| LeonidaMP / SixM and LeonidaOS | Underlying platform/framework and original resources; [distributed licensing notice](licenses/LeonidaMP-LICENSING.md). Component-specific licenses continue to apply |
+| LeonidaMP and LeonidaOS | Underlying platform/framework and original resources; [distributed licensing notice](licenses/LeonidaMP-LICENSING.md). Component-specific licenses continue to apply |
 | AmericasM resource adaptations | Original contributors; [retained MIT license](licenses/LICENSE-AmericasM-resources.txt) |
 | QB-Core spawn presentation | QB-Core contributors; adapted browser presentation at revision `0cb18b1ea2d6b55bdfec45abd6c3002f88173f00`; [GPL-3.0 text](licenses/LICENSE-QB-Spawn.txt) |
 | Awleks / Overextended target appearance | Awleks and upstream ox_target authors; selected browser appearance helpers, not a complete FiveM target backend; [retained MIT notice](licenses/LICENSE-Awleks-Target.txt) |

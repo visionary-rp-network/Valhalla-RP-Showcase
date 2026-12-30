@@ -108,4 +108,4 @@ Do not include passwords, authorization codes, private server keys, personal fil
 - [Official walkthrough](https://sixm.run/en/tutorials)
 - [Microsoft WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
 
-**Based on LeonidaMP by SixM — https://sixm.run.** Valhalla is an independent community server; this guide is not an official platform release.
+**Built on LeonidaMP.** Valhalla is an independent community server; this guide is not an official platform release.

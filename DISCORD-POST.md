@@ -18,7 +18,7 @@ We've moved hosting to a VPS and confirmed an external join. Our latest source u
 
 ## Platform credits
 
-**Based on LeonidaMP by SixM — https://sixm.run**
+**Built on LeonidaMP.**
 
 Credit to LeonidaMP, the original framework/resource authors and LeonidaOS contributors. Valhalla's work builds on their foundation; this is an independent community project, not an official release or endorsement.
 

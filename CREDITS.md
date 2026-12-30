@@ -1,6 +1,6 @@
 # Credits and attribution
 
-**Based on LeonidaMP by SixM — https://sixm.run**
+**Built on LeonidaMP.**
 
 ## Project ownership and community
 

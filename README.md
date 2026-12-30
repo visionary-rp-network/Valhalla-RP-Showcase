@@ -158,7 +158,7 @@ The gallery keeps individual UI screenshots together, including fishing, interac
 
 ## Project credit and licenses
 
-> Platform attribution: Based on LeonidaMP by SixM — https://sixm.run
+> Platform attribution: LeonidaMP and LeonidaOS contributors. See the retained original-author notices.
 
 **sovereign_rp / Visionary Role Play Network (VRP)** lead Valhalla RP's identity, direction, city configuration and project-specific integration work. The underlying multiplayer platform, LeonidaOS and original framework/resources are credited to **LeonidaMP** and their respective authors. Reviewed adaptations retain their original notices.
 

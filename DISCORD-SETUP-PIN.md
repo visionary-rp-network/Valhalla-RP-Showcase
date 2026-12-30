@@ -22,4 +22,4 @@ https://github.com/visionary-rp-network/Valhalla-RP-Showcase/blob/main/PLAYER-SE
 
 **Guide download:** https://github.com/visionary-rp-network/Valhalla-RP-Showcase/blob/main/downloads/Valhalla-Player-Setup.zip
 
-**Based on LeonidaMP by SixM — https://sixm.run.** Credit to the platform and resource authors.
+**Built on LeonidaMP.** Credit to the platform and resource authors.
