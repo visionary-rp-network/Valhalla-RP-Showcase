@@ -16,7 +16,7 @@ Our related projects are **Valhalla RP — FiveM/Qbox**, **Broken Spur — RedM*
 
 ## Platform and resource authors
 
-LeonidaMP/SixM supplies the underlying multiplayer platform and RP framework. Its character, inventory, phone/LeonidaOS, shop, vehicle, housing, job and UI components remain credited to their original authors. Valhalla adds city configuration, integrations, interface adaptations, original editing/gameplay work and selected resource adaptations; it does not claim authorship of the entire foundation.
+LeonidaMP supplies the underlying multiplayer platform and RP framework. Its character, inventory, phone/LeonidaOS, shop, vehicle, housing, job and UI components remain credited to their original authors. Valhalla adds city configuration, integrations, interface adaptations, original editing/gameplay work and selected resource adaptations; it does not claim authorship of the entire foundation.
 
 - Official LeonidaMP project: https://github.com/sixm-qbcore/sixm-qbcore
 - Original resource notices: https://github.com/sixm-qbcore/sixm-qbcore/blob/main/resources/NOTICE.md

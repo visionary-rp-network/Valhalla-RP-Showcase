@@ -18,7 +18,7 @@ The official client instructions list Microsoft Edge WebView2 as a requirement. 
 
 ## 3. Install the official launcher
 
-1. Open the [official LeonidaMP/SixM download page](https://sixm.run/en/download).
+1. Open the [official LeonidaMP download page](https://sixm.run/en/download).
 2. Download the Windows x64 setup and run it.
 3. Follow the installation prompts and let the launcher complete required updates.
 4. If asked for a game folder, choose the actual compatible game installation folder from step 1. Do not choose the Valhalla server, this help package or the launcher installer folder.

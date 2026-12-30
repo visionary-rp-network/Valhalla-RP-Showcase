@@ -2,7 +2,7 @@
 
 **A Visionary Role Play Network (VRP) project · Creator / project lead: sovereign_rp**
 
-A GTA6 roleplay city built on **LeonidaMP by SixM** and **LeonidaOS**, bringing our Valhalla FiveM/Qbox and Broken Spur RedM experience into Leonida. Characters, inventory, money, vehicles, businesses and activities connect through the same server records and economy.
+A GTA6 roleplay city built on **LeonidaMP** and **LeonidaOS**, bringing our Valhalla FiveM/Qbox and Broken Spur RedM experience into Leonida. Characters, inventory, money, vehicles, businesses and activities connect through the same server records and economy.
 
 **[Community Discord](https://discord.gg/KgXWuEBrSg)** · [sovereign_rp on Twitch](https://www.twitch.tv/sovereign_rp)
 
@@ -11,7 +11,7 @@ A GTA6 roleplay city built on **LeonidaMP by SixM** and **LeonidaOS**, bringing 
 - **Server browser name:** Valhalla RP
 - **Direct Connect:** `128.254.184.73:30140`
 - **Configured slots:** 32
-- **Client:** [LeonidaMP/SixM launcher](https://sixm.run/en/download)
+- **Client:** [LeonidaMP launcher](https://sixm.run/en/download)
 - **Help:** [Player setup guide](PLAYER-SETUP.md) · [Download help package](downloads/Valhalla-Player-Setup.zip)
 
 ## Server showcase
@@ -158,7 +158,9 @@ The gallery keeps individual UI screenshots together, including fishing, interac
 
 ## Project credit and licenses
 
-**sovereign_rp / Visionary Role Play Network (VRP)** lead Valhalla RP's identity, direction, city configuration and project-specific integration work. The underlying multiplayer platform, LeonidaOS and original framework/resources are credited to **LeonidaMP / SixM** and their respective authors. Reviewed adaptations retain their original notices.
+> Platform attribution: Based on LeonidaMP by SixM — https://sixm.run
+
+**sovereign_rp / Visionary Role Play Network (VRP)** lead Valhalla RP's identity, direction, city configuration and project-specific integration work. The underlying multiplayer platform, LeonidaOS and original framework/resources are credited to **LeonidaMP** and their respective authors. Reviewed adaptations retain their original notices.
 
 [People and upstream credits](CREDITS.md) · [Project attribution](NOTICE.md) · [License index](LICENSES.md)
 

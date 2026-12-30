@@ -16,9 +16,11 @@ We've moved hosting to a VPS and confirmed an external join. Our latest source u
 
 **Public server information and UI showcase:** https://github.com/visionary-rp-network/Valhalla-RP-Showcase
 
+## Platform credits
+
 **Based on LeonidaMP by SixM — https://sixm.run**
 
-Credit to LeonidaMP/SixM, the original framework/resource authors and LeonidaOS contributors. Valhalla's work builds on their foundation; this is an independent community project, not an official release or endorsement.
+Credit to LeonidaMP, the original framework/resource authors and LeonidaOS contributors. Valhalla's work builds on their foundation; this is an independent community project, not an official release or endorsement.
 
 **Project:** Visionary Role Play Network (VRP) · **Creator / project lead:** sovereign_rp
 **Community:** https://discord.gg/KgXWuEBrSg
