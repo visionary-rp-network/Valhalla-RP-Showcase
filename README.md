@@ -2,7 +2,7 @@
 
 **A Visionary Role Play Network (VRP) project · Creator / project lead: sovereign_rp**
 
-A GTA6 roleplay city built on **LeonidaMP** and **LeonidaOS**, bringing our Valhalla FiveM/Qbox and Broken Spur RedM experience into Leonida. Characters, inventory, money, vehicles, businesses and activities connect through the same server records and economy.
+Valhalla RP brings our FiveM/Qbox and Broken Spur RedM experience into a connected GTA6 roleplay city. Characters, inventory, money, vehicles, businesses and activities connect through the same server records and economy.
 
 **[Community Discord](https://discord.gg/KgXWuEBrSg)** · [sovereign_rp on Twitch](https://www.twitch.tv/sovereign_rp)
 
@@ -158,7 +158,6 @@ The gallery keeps individual UI screenshots together, including fishing, interac
 
 ## Project credit and licenses
 
-> Platform attribution: LeonidaMP and LeonidaOS contributors. See the retained original-author notices.
 
 **sovereign_rp / Visionary Role Play Network (VRP)** lead Valhalla RP's identity, direction, city configuration and project-specific integration work. The underlying multiplayer platform, LeonidaOS and original framework/resources are credited to **LeonidaMP** and their respective authors. Reviewed adaptations retain their original notices.
 
